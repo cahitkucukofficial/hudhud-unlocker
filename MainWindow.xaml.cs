@@ -8,7 +8,7 @@ namespace HudhudUnlocker;
 
 public partial class MainWindow : Window
 {
-    private const string SURUM = "1.0.5";
+    private const string SURUM = "1.0.6";
     private const string PRODUCT_ID = "UUoibzNraoBDWbRKFIhPJQ==";
     private const string SATIN_AL_URL = "https://ahmetrauf.gumroad.com/l/kstgvb";
     private const string SATIN_AL_FIYAT = "$5";
